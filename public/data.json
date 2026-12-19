@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 06:57:33",
-  "updated_ts": 1797634653,
+  "updated_at": "2026-12-19 08:06:18",
+  "updated_ts": 1797638778,
   "market_status": "週末休市",
   "tw": [
     {
@@ -360,15 +360,15 @@
     {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "price": 33.07,
-      "change": 0.0,
-      "pct": 0.01,
-      "high": 33.17,
+      "price": 33.1,
+      "change": 0.03,
+      "pct": 0.1,
+      "high": 33.16,
       "low": 33.04,
       "ma5": 33.07,
-      "ma10": 33.03,
+      "ma10": 33.04,
       "ma20": 32.99,
-      "rsi": 56.6,
+      "rsi": 58.4,
       "vol_ratio": null
     }
   ],
@@ -599,15 +599,15 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "price": 33.07,
-      "change": 0.0,
-      "pct": 0.01,
-      "high": 33.17,
+      "price": 33.1,
+      "change": 0.03,
+      "pct": 0.1,
+      "high": 33.16,
       "low": 33.04,
       "ma5": 33.07,
-      "ma10": 33.03,
+      "ma10": 33.04,
       "ma20": 32.99,
-      "rsi": 56.6,
+      "rsi": 58.4,
       "vol_ratio": null
     },
     "us10y": {
