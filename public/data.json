@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 04:25:31",
-  "updated_ts": 1798143931,
-  "market_status": "美股開盤中",
+  "updated_at": "2026-12-25 08:29:13",
+  "updated_ts": 1798158553,
+  "market_status": "盤後時段",
   "tw": [
     {
       "name": "加權指數",
@@ -157,7 +157,7 @@
       "ma10": 24273.94,
       "ma20": 24252.34,
       "rsi": 60.7,
-      "vol_ratio": 0.64
+      "vol_ratio": 0.65
     },
     {
       "name": "Dow Jones",
@@ -227,7 +227,7 @@
       "ma10": 278.88,
       "ma20": 282.66,
       "rsi": 56.5,
-      "vol_ratio": 0.37
+      "vol_ratio": 0.38
     },
     {
       "name": "AMZN",
@@ -255,7 +255,7 @@
       "ma10": 378.21,
       "ma20": 385.5,
       "rsi": 42.8,
-      "vol_ratio": 0.45
+      "vol_ratio": 0.46
     },
     {
       "name": "META",
@@ -283,7 +283,7 @@
       "ma10": 658.16,
       "ma20": 656.12,
       "rsi": 60.2,
-      "vol_ratio": 0.38
+      "vol_ratio": 0.39
     }
   ],
   "macro": [
@@ -360,15 +360,15 @@
     {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "price": 32.99,
-      "change": -0.08,
-      "pct": -0.26,
-      "high": 33.12,
-      "low": 32.95,
-      "ma5": 33.06,
+      "price": 33.01,
+      "change": -0.04,
+      "pct": -0.12,
+      "high": 33.03,
+      "low": 32.98,
+      "ma5": 33.05,
       "ma10": 33.06,
       "ma20": 33.01,
-      "rsi": 55.7,
+      "rsi": 47.5,
       "vol_ratio": null
     }
   ],
@@ -538,7 +538,7 @@
       "ma10": 24273.94,
       "ma20": 24252.34,
       "rsi": 60.7,
-      "vol_ratio": 0.64
+      "vol_ratio": 0.65
     },
     "vix": {
       "name": "VIX",
@@ -599,15 +599,15 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "price": 32.99,
-      "change": -0.08,
-      "pct": -0.26,
-      "high": 33.12,
-      "low": 32.95,
-      "ma5": 33.06,
+      "price": 33.01,
+      "change": -0.04,
+      "pct": -0.12,
+      "high": 33.03,
+      "low": 32.98,
+      "ma5": 33.05,
       "ma10": 33.06,
       "ma20": 33.01,
-      "rsi": 55.7,
+      "rsi": 47.5,
       "vol_ratio": null
     },
     "us10y": {
