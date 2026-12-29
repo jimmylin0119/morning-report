@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 05:27:55",
-  "updated_ts": 1798579675,
+  "updated_at": "2026-12-30 05:41:02",
+  "updated_ts": 1798580462,
   "market_status": "盤後時段",
   "tw": [
     {
@@ -143,7 +143,7 @@
       "ma10": 7265.44,
       "ma20": 7249.9,
       "rsi": 56.5,
-      "vol_ratio": 0.45
+      "vol_ratio": 0.46
     },
     {
       "name": "NASDAQ",
@@ -157,7 +157,7 @@
       "ma10": 24586.96,
       "ma20": 24323.25,
       "rsi": 60.4,
-      "vol_ratio": 0.84
+      "vol_ratio": 0.85
     },
     {
       "name": "Dow Jones",
@@ -171,7 +171,7 @@
       "ma10": 49534.29,
       "ma20": 49899.49,
       "rsi": 47.6,
-      "vol_ratio": 0.77
+      "vol_ratio": 0.79
     },
     {
       "name": "NVDA",
@@ -290,26 +290,26 @@
     {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 15.54,
-      "change": 0.11,
-      "pct": 0.71,
+      "price": 15.55,
+      "change": 0.12,
+      "pct": 0.78,
       "high": 16.06,
       "low": 15.41,
-      "ma5": 15.76,
+      "ma5": 15.77,
       "ma10": 18.28,
       "ma20": 20.02,
-      "rsi": 36.7,
+      "rsi": 36.8,
       "vol_ratio": null
     },
     {
       "name": "美元指數 DXY",
       "symbol": "DX-Y.NYB",
-      "price": 106.78,
-      "change": 0.38,
-      "pct": 0.36,
+      "price": 106.79,
+      "change": 0.39,
+      "pct": 0.37,
       "high": 106.83,
       "low": 106.27,
-      "ma5": 106.34,
+      "ma5": 106.35,
       "ma10": 106.26,
       "ma20": 105.66,
       "rsi": 70.2,
@@ -332,43 +332,43 @@
     {
       "name": "布蘭特原油",
       "symbol": "BZ=F",
-      "price": 86.87,
-      "change": -3.28,
-      "pct": -3.64,
+      "price": 86.84,
+      "change": -3.31,
+      "pct": -3.67,
       "high": 89.13,
-      "low": 86.85,
+      "low": 86.83,
       "ma5": 90.47,
       "ma10": 89.2,
       "ma20": 89.84,
       "rsi": 42.7,
-      "vol_ratio": 1.38
+      "vol_ratio": 1.39
     },
     {
       "name": "黃金",
       "symbol": "GC=F",
-      "price": 3552.4,
-      "change": -50.7,
-      "pct": -1.41,
+      "price": 3555.3,
+      "change": -47.8,
+      "pct": -1.33,
       "high": 3637.7,
       "low": 3550.2,
-      "ma5": 3605.62,
-      "ma10": 3645.34,
-      "ma20": 3693.88,
-      "rsi": 30.3,
+      "ma5": 3606.2,
+      "ma10": 3645.63,
+      "ma20": 3694.03,
+      "rsi": 30.5,
       "vol_ratio": 1.19
     },
     {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "price": 32.98,
-      "change": -0.0,
-      "pct": -0.01,
+      "price": 32.99,
+      "change": 0.0,
+      "pct": 0.0,
       "high": 33.11,
       "low": 32.97,
       "ma5": 33.02,
       "ma10": 33.05,
       "ma20": 33.01,
-      "rsi": 52.0,
+      "rsi": 52.3,
       "vol_ratio": null
     }
   ],
@@ -524,7 +524,7 @@
       "ma10": 7265.44,
       "ma20": 7249.9,
       "rsi": 56.5,
-      "vol_ratio": 0.45
+      "vol_ratio": 0.46
     },
     "nasdaq": {
       "name": "NASDAQ",
@@ -538,31 +538,31 @@
       "ma10": 24586.96,
       "ma20": 24323.25,
       "rsi": 60.4,
-      "vol_ratio": 0.84
+      "vol_ratio": 0.85
     },
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 15.54,
-      "change": 0.11,
-      "pct": 0.71,
+      "price": 15.55,
+      "change": 0.12,
+      "pct": 0.78,
       "high": 16.06,
       "low": 15.41,
-      "ma5": 15.76,
+      "ma5": 15.77,
       "ma10": 18.28,
       "ma20": 20.02,
-      "rsi": 36.7,
+      "rsi": 36.8,
       "vol_ratio": null
     },
     "dxy": {
       "name": "美元指數 DXY",
       "symbol": "DX-Y.NYB",
-      "price": 106.78,
-      "change": 0.38,
-      "pct": 0.36,
+      "price": 106.79,
+      "change": 0.39,
+      "pct": 0.37,
       "high": 106.83,
       "low": 106.27,
-      "ma5": 106.34,
+      "ma5": 106.35,
       "ma10": 106.26,
       "ma20": 105.66,
       "rsi": 70.2,
@@ -571,43 +571,43 @@
     "gold": {
       "name": "黃金",
       "symbol": "GC=F",
-      "price": 3552.4,
-      "change": -50.7,
-      "pct": -1.41,
+      "price": 3555.3,
+      "change": -47.8,
+      "pct": -1.33,
       "high": 3637.7,
       "low": 3550.2,
-      "ma5": 3605.62,
-      "ma10": 3645.34,
-      "ma20": 3693.88,
-      "rsi": 30.3,
+      "ma5": 3606.2,
+      "ma10": 3645.63,
+      "ma20": 3694.03,
+      "rsi": 30.5,
       "vol_ratio": 1.19
     },
     "oil": {
       "name": "布蘭特原油",
       "symbol": "BZ=F",
-      "price": 86.87,
-      "change": -3.28,
-      "pct": -3.64,
+      "price": 86.84,
+      "change": -3.31,
+      "pct": -3.67,
       "high": 89.13,
-      "low": 86.85,
+      "low": 86.83,
       "ma5": 90.47,
       "ma10": 89.2,
       "ma20": 89.84,
       "rsi": 42.7,
-      "vol_ratio": 1.38
+      "vol_ratio": 1.39
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "price": 32.98,
-      "change": -0.0,
-      "pct": -0.01,
+      "price": 32.99,
+      "change": 0.0,
+      "pct": 0.0,
       "high": 33.11,
       "low": 32.97,
       "ma5": 33.02,
       "ma10": 33.05,
       "ma20": 33.01,
-      "rsi": 52.0,
+      "rsi": 52.3,
       "vol_ratio": null
     },
     "us10y": {
